@@ -1,0 +1,131 @@
+2025-10-21 23:33:34 - ETL_Pipeline - INFO - ✅ Logger başarıyla oluşturuldu!
+2025-10-21 23:33:34 - ETL_Pipeline - INFO - Test mesajı - ETL Pipeline hazır
+2025-10-21 23:35:02 - ETL_Pipeline - INFO - 📂 Veri okunuyor: data/raw/NVDA.csv
+2025-10-21 23:35:02 - ETL_Pipeline - INFO - ✅ Veri başarıyla okundu: 1006 satır, 7 sütun
+2025-10-21 23:35:02 - ETL_Pipeline - INFO - 📊 Sütunlar: ['Date', 'Open', 'High', 'Low', 'Close', 'Adj Close', 'Volume']
+2025-10-21 23:35:02 - ETL_Pipeline - INFO - 📅 Tarih aralığı: 2020-01-02 → 2023-12-29
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - 📂 Veri okunuyor: data/raw/NVDA.csv
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - ✅ Veri başarıyla okundu: 1006 satır, 7 sütun
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - 📊 Sütunlar: ['Date', 'Open', 'High', 'Low', 'Close', 'Adj Close', 'Volume']
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - 📅 Tarih aralığı: 2020-01-02 → 2023-12-29
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - 🔄 Veri dönüştürme başlıyor...
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - ✅ Tarih formatı düzeltildi
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - 🔍 Veri kalitesi kontrol ediliyor...
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - 📊 Teknik göstergeler hesaplanıyor...
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - ✅ Günlük getiri hesaplandı
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - ✅ SMA_20 hesaplandı
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - ✅ SMA_50 hesaplandı
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - ✅ Volatilite hesaplandı
+2025-10-21 23:36:02 - ETL_Pipeline - INFO - ✅ Dönüştürme tamamlandı: 1006 satır, 13 sütun
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - 📂 Veri okunuyor: data/raw/NVDA.csv
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - ✅ Veri başarıyla okundu: 1006 satır, 7 sütun
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - 📊 Sütunlar: ['Date', 'Open', 'High', 'Low', 'Close', 'Adj Close', 'Volume']
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - 📅 Tarih aralığı: 2020-01-02 → 2023-12-29
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - 🔄 Veri dönüştürme başlıyor...
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - ✅ Tarih formatı düzeltildi
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - 🔍 Veri kalitesi kontrol ediliyor...
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - 📊 Teknik göstergeler hesaplanıyor...
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - ✅ Günlük getiri hesaplandı
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - ✅ SMA_20 hesaplandı
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - ✅ SMA_50 hesaplandı
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - ✅ Volatilite hesaplandı
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - ✅ Dönüştürme tamamlandı: 1006 satır, 13 sütun
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - 💾 Veri veritabanına yükleniyor...
+2025-10-21 23:37:47 - ETL_Pipeline - INFO - 🔌 Veritabanı bağlantısı oluşturuldu: database/stocks.db
+2025-10-21 23:37:47 - ETL_Pipeline - ERROR - ❌ Veri yükleme hatası: (sqlite3.OperationalError) unable to open database file
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 📂 Veri okunuyor: data/raw/NVDA.csv
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ Veri başarıyla okundu: 1006 satır, 7 sütun
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 📊 Sütunlar: ['Date', 'Open', 'High', 'Low', 'Close', 'Adj Close', 'Volume']
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 📅 Tarih aralığı: 2020-01-02 → 2023-12-29
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 🔄 Veri dönüştürme başlıyor...
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ Tarih formatı düzeltildi
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 🔍 Veri kalitesi kontrol ediliyor...
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 📊 Teknik göstergeler hesaplanıyor...
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ Günlük getiri hesaplandı
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ SMA_20 hesaplandı
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ SMA_50 hesaplandı
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ Volatilite hesaplandı
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ Dönüştürme tamamlandı: 1006 satır, 13 sütun
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 💾 Veri veritabanına yükleniyor...
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 🔌 Veritabanı bağlantısı oluşturuldu: database/stocks.db
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ 1006 satır 'stock_prices' tablosuna yüklendi
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - ✅ Doğrulama: Veritabanında 1006 satır var
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 📊 İlk 3 satır başarıyla okundu
+2025-10-21 23:40:11 - ETL_Pipeline - INFO - 💾 İşlenmiş veri CSV olarak kaydedildi: data/processed/nvda_processed.csv
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ============================================================
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 🚀 ETL PIPELINE BAŞLIYOR
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ============================================================
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 
+📥 ADIM 1: EXTRACT (Veri Çekme)
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📂 Veri okunuyor: data/raw/NVDA.csv
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ Veri başarıyla okundu: 1006 satır, 7 sütun
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📊 Sütunlar: ['Date', 'Open', 'High', 'Low', 'Close', 'Adj Close', 'Volume']
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📅 Tarih aralığı: 2020-01-02 → 2023-12-29
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 
+🔄 ADIM 2: TRANSFORM (Veri Dönüştürme)
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 🔄 Veri dönüştürme başlıyor...
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ Tarih formatı düzeltildi
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 🔍 Veri kalitesi kontrol ediliyor...
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📊 Teknik göstergeler hesaplanıyor...
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ Günlük getiri hesaplandı
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ SMA_20 hesaplandı
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ SMA_50 hesaplandı
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ Volatilite hesaplandı
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ Dönüştürme tamamlandı: 1006 satır, 13 sütun
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 
+💾 ADIM 3: LOAD (Veri Yükleme)
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 💾 Veri veritabanına yükleniyor...
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 🔌 Veritabanı bağlantısı oluşturuldu: database/stocks.db
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ 1006 satır 'stock_prices' tablosuna yüklendi
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ Doğrulama: Veritabanında 1006 satır var
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📊 İlk 3 satır başarıyla okundu
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 💾 İşlenmiş veri CSV olarak kaydedildi: data/processed/nvda_processed.csv
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 
+============================================================
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ✅ ETL PIPELINE BAŞARIYLA TAMAMLANDI!
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ============================================================
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📊 İşlenen Satır: 1006
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📊 Toplam Sütun: 13
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📂 Veritabanı: database/stocks.db
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📂 İşlenmiş CSV: data/processed/nvda_processed.csv
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - 📂 Log Dosyası: logs/etl_pipeline.log
+2025-10-21 23:43:35 - ETL_Pipeline - INFO - ============================================================
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ============================================================
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 🚀 ETL PIPELINE BAŞLIYOR
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ============================================================
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 
+📥 ADIM 1: EXTRACT (Veri Çekme)
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 📂 Veri okunuyor: data/raw/NVDA.csv
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ✅ Veri başarıyla okundu: 1006 satır, 7 sütun
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 📊 Sütunlar: ['Date', 'Open', 'High', 'Low', 'Close', 'Adj Close', 'Volume']
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 📅 Tarih aralığı: 2020-01-02 → 2023-12-29
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 
+🔄 ADIM 2: TRANSFORM (Veri Dönüştürme)
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 🔄 Veri dönüştürme başlıyor...
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ✅ Tarih formatı düzeltildi
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 🔍 Veri kalitesi kontrol ediliyor...
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - 📊 Teknik göstergeler hesaplanıyor...
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ✅ Günlük getiri hesaplandı
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ✅ SMA_20 hesaplandı
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ✅ SMA_50 hesaplandı
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ✅ Volatilite hesaplandı
+2025-10-21 23:50:05 - ETL_Pipeline - INFO - ✅ Dönüştürme tamamlandı: 1006 satır, 13 sütun
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 
+💾 ADIM 3: LOAD (Veri Yükleme)
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 💾 Veri veritabanına yükleniyor...
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 🔌 Veritabanı bağlantısı oluşturuldu: database/stocks.db
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - ✅ 1006 satır 'stock_prices' tablosuna yüklendi
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - ✅ Doğrulama: Veritabanında 1006 satır var
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 📊 İlk 3 satır başarıyla okundu
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 💾 İşlenmiş veri CSV olarak kaydedildi: data/processed/nvda_processed.csv
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 
+============================================================
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - ✅ ETL PIPELINE BAŞARIYLA TAMAMLANDI!
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - ============================================================
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 📊 İşlenen Satır: 1006
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 📊 Toplam Sütun: 13
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 📂 Veritabanı: database/stocks.db
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 📂 İşlenmiş CSV: data/processed/nvda_processed.csv
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - 📂 Log Dosyası: logs/etl_pipeline.log
+2025-10-21 23:50:06 - ETL_Pipeline - INFO - ============================================================

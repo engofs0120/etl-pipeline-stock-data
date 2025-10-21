@@ -1,0 +1,19 @@
+# ETL Pipeline Configuration
+
+paths:
+  raw_data: "data/raw/NVDA.csv"
+  processed_data: "data/processed/nvda_processed.csv"
+  database: "database/stocks.db"
+  log_file: "logs/etl_pipeline.log"
+
+database:
+  table_name: "stock_prices"
+  
+data_quality:
+  check_nulls: true
+  check_duplicates: true
+  min_volume: 1000
+  
+technical_indicators:
+  sma_periods: [20, 50]
+  calculate_returns: true
