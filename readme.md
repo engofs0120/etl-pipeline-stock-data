@@ -177,9 +177,6 @@ technical_indicators:
 
 ## 👤 Author
 
-**[Senin Adın]**
-- Data Engineer
-- Portfolio: [LinkedIn/GitHub URL]
 
 ---
 
