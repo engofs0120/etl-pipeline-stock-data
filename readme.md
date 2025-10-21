@@ -56,7 +56,7 @@ project_1_etl_pipeline/
 ### 1. Clone & Setup
 ```bash
 # Clone repository
-git clone <your-repo-url>
+git clone https://github.com/engofs0120/etl-pipeline-stock-data.git
 cd project_1_etl_pipeline
 
 # Create virtual environment
